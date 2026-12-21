@@ -1,0 +1,21 @@
+[project]
+name = "beasiswa-agent"
+version = "0.1.0"
+description = "Multi-agent berbasis LangGraph: profil mahasiswa, rekomendasi beasiswa, dan insight kampus"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["B008", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Folder project ikut dicari saat import, jadi perintah "pytest" langsung bisa
+# menemukan paket agents/, backend/, dan shared/.
+pythonpath = ["."]
+asyncio_mode = "auto"
+filterwarnings = ["ignore::DeprecationWarning"]

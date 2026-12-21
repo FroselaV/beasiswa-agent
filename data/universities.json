@@ -1,0 +1,2014 @@
+{
+  "version": 1,
+  "catatan": "Katalog kampus & program studi terkurasi. Struktur kurikulum disederhanakan untuk keperluan demo, bukan dokumen resmi.",
+  "universities": [
+    {
+      "id": "uib",
+      "name": "Universitas Internasional Batam",
+      "country": "Indonesia",
+      "city": "Batam",
+      "ranking": null,
+      "profile": "Universitas swasta di Batam dengan fokus bisnis, teknologi, dan kewirausahaan; banyak kerja sama industri di kawasan Batam-Singapura-Johor.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Nilai rapor semester 1-5 atau hasil tes masuk",
+        "Wawancara untuk program tertentu"
+      ],
+      "website": "https://uib.ac.id",
+      "programs": [
+        {
+          "id": "uib-sistem-informasi",
+          "name": "Sistem Informasi",
+          "degree": "S1",
+          "faculty": "Fakultas Ilmu Komputer",
+          "accreditation": "Baik Sekali",
+          "description": "Menghubungkan teknologi informasi dengan proses bisnis: analisis kebutuhan, perancangan sistem, dan pengelolaan data untuk pengambilan keputusan.",
+          "competencies": [
+            "Analisis dan perancangan sistem informasi",
+            "Perancangan basis data dan data warehouse",
+            "Manajemen proyek teknologi informasi",
+            "Analitik data bisnis"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Dasar Pemrograman",
+              "credits": 3,
+              "competencies": [
+                "Logika algoritma"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Basis Data",
+              "credits": 3,
+              "competencies": [
+                "Pemodelan data relasional"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Analisis & Perancangan Sistem",
+              "credits": 3,
+              "competencies": [
+                "Pemodelan proses bisnis"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Data Warehouse & BI",
+              "credits": 3,
+              "competencies": [
+                "Perancangan dashboard"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Manajemen Proyek TI",
+              "credits": 3,
+              "competencies": [
+                "Perencanaan proyek"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Analitik Data Bisnis",
+              "credits": 3,
+              "competencies": [
+                "Statistika terapan"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Business Analyst",
+              "industry": "Perbankan & Fintech",
+              "salary_range": "Rp 6-10 juta"
+            },
+            {
+              "position": "System Analyst",
+              "industry": "Konsultan TI",
+              "salary_range": "Rp 7-12 juta"
+            },
+            {
+              "position": "Data Analyst",
+              "industry": "E-commerce",
+              "salary_range": "Rp 6-11 juta"
+            }
+          ]
+        },
+        {
+          "id": "uib-manajemen",
+          "name": "Manajemen",
+          "degree": "S1",
+          "faculty": "Fakultas Ekonomi dan Bisnis",
+          "accreditation": "Baik Sekali",
+          "description": "Mempelajari pengelolaan organisasi: pemasaran, keuangan, operasional, dan sumber daya manusia, dengan penekanan pada bisnis lintas batas (cross-border).",
+          "competencies": [
+            "Perencanaan strategi bisnis",
+            "Analisis keuangan dasar",
+            "Manajemen pemasaran",
+            "Kewirausahaan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Bisnis",
+              "credits": 3,
+              "competencies": [
+                "Konsep bisnis"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Akuntansi Dasar",
+              "credits": 3,
+              "competencies": [
+                "Siklus akuntansi"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Manajemen Pemasaran",
+              "credits": 3,
+              "competencies": [
+                "Segmentasi pasar"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Manajemen Keuangan",
+              "credits": 3,
+              "competencies": [
+                "Analisis rasio"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Manajemen Operasi",
+              "credits": 3,
+              "competencies": [
+                "Efisiensi proses"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Kewirausahaan",
+              "credits": 3,
+              "competencies": [
+                "Business model canvas"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Staf Pemasaran",
+              "industry": "Retail & FMCG",
+              "salary_range": "Rp 5-8 juta"
+            },
+            {
+              "position": "Analis Keuangan",
+              "industry": "Perbankan",
+              "salary_range": "Rp 6-10 juta"
+            },
+            {
+              "position": "Wirausaha",
+              "industry": "UMKM & Perdagangan",
+              "salary_range": "Variatif"
+            }
+          ]
+        },
+        {
+          "id": "uib-ilmu-hukum",
+          "name": "Ilmu Hukum",
+          "degree": "S1",
+          "faculty": "Fakultas Hukum",
+          "accreditation": "Baik Sekali",
+          "description": "Mempelajari hukum Indonesia dan lintas negara, dengan penekanan pada hukum bisnis dan investasi di kawasan Batam-Singapura-Johor.",
+          "competencies": [
+            "Legal drafting & legal opinion",
+            "Hukum bisnis dan investasi",
+            "Penyelesaian sengketa",
+            "Hukum internasional"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Ilmu Hukum",
+              "credits": 3,
+              "competencies": [
+                "Dasar hukum"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Hukum Perdata",
+              "credits": 3,
+              "competencies": [
+                "Perikatan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Hukum Pidana",
+              "credits": 3,
+              "competencies": [
+                "Delik"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Hukum Bisnis",
+              "credits": 3,
+              "competencies": [
+                "Kontrak bisnis"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Hukum Internasional",
+              "credits": 3,
+              "competencies": [
+                "Traktat"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Praktik Peradilan",
+              "credits": 3,
+              "competencies": [
+                "Litigasi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Legal Officer",
+              "industry": "Korporasi",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "Staf Advokat",
+              "industry": "Firma Hukum",
+              "salary_range": "Rp 5-10 juta"
+            },
+            {
+              "position": "Compliance Analyst",
+              "industry": "Perbankan",
+              "salary_range": "Rp 7-12 juta"
+            }
+          ]
+        },
+        {
+          "id": "uib-akuntansi",
+          "name": "Akuntansi",
+          "degree": "S1",
+          "faculty": "Fakultas Ekonomi dan Bisnis",
+          "accreditation": "Baik Sekali",
+          "description": "Menyiapkan akuntan yang mampu menyusun laporan keuangan, melakukan audit, dan memahami perpajakan untuk bisnis lintas batas.",
+          "competencies": [
+            "Penyusunan laporan keuangan",
+            "Audit internal",
+            "Perpajakan",
+            "Analisis biaya"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Akuntansi",
+              "credits": 3,
+              "competencies": [
+                "Siklus akuntansi"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Akuntansi Keuangan Menengah",
+              "credits": 3,
+              "competencies": [
+                "PSAK"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Akuntansi Biaya",
+              "credits": 3,
+              "competencies": [
+                "Harga pokok"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Perpajakan",
+              "credits": 3,
+              "competencies": [
+                "PPh & PPN"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Auditing",
+              "credits": 3,
+              "competencies": [
+                "Prosedur audit"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Sistem Informasi Akuntansi",
+              "credits": 3,
+              "competencies": [
+                "Pengendalian internal"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Staf Akuntansi",
+              "industry": "Korporasi",
+              "salary_range": "Rp 5-9 juta"
+            },
+            {
+              "position": "Auditor Junior",
+              "industry": "Kantor Akuntan",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "Staf Pajak",
+              "industry": "Konsultan Pajak",
+              "salary_range": "Rp 5-10 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "Universitas Indonesia",
+      "country": "Indonesia",
+      "city": "Depok",
+      "ranking": 1,
+      "profile": "Kampus negeri tertua dengan reputasi riset kuat; memiliki jaringan alumni luas dan banyak program internasional.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Lolos SNBP, SNBT, atau SIMAK UI",
+        "Nilai UTBK memenuhi ambang program studi"
+      ],
+      "website": "https://ui.ac.id",
+      "programs": [
+        {
+          "id": "ui-ilmu-komputer",
+          "name": "Ilmu Komputer",
+          "degree": "S1",
+          "faculty": "Fakultas Ilmu Komputer",
+          "accreditation": "Unggul",
+          "description": "Fokus pada fondasi ilmu komputer: algoritma, kecerdasan buatan, rekayasa perangkat lunak, dan sistem terdistribusi.",
+          "competencies": [
+            "Rekayasa perangkat lunak",
+            "Kecerdasan buatan & machine learning",
+            "Struktur data dan algoritma",
+            "Keamanan informasi"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Dasar-Dasar Pemrograman",
+              "credits": 4,
+              "competencies": [
+                "Pemrograman prosedural"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Struktur Data & Algoritma",
+              "credits": 4,
+              "competencies": [
+                "Kompleksitas algoritma"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Basis Data",
+              "credits": 3,
+              "competencies": [
+                "SQL & normalisasi"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Kecerdasan Artifisial",
+              "credits": 3,
+              "competencies": [
+                "Pencarian & reasoning"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Rekayasa Perangkat Lunak",
+              "credits": 3,
+              "competencies": [
+                "Metodologi agile"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Pembelajaran Mesin",
+              "credits": 3,
+              "competencies": [
+                "Klasifikasi & regresi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Software Engineer",
+              "industry": "Teknologi",
+              "salary_range": "Rp 10-18 juta"
+            },
+            {
+              "position": "Machine Learning Engineer",
+              "industry": "AI & Data",
+              "salary_range": "Rp 12-22 juta"
+            },
+            {
+              "position": "Peneliti",
+              "industry": "Riset & Akademik",
+              "salary_range": "Rp 7-15 juta"
+            }
+          ]
+        },
+        {
+          "id": "ui-akuntansi",
+          "name": "Akuntansi",
+          "degree": "S1",
+          "faculty": "Fakultas Ekonomi dan Bisnis",
+          "accreditation": "Unggul",
+          "description": "Menyiapkan tenaga akuntansi profesional: pelaporan keuangan, audit, perpajakan, dan akuntansi manajemen.",
+          "competencies": [
+            "Penyusunan laporan keuangan",
+            "Audit dan pengendalian internal",
+            "Perpajakan",
+            "Analisis biaya"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Akuntansi",
+              "credits": 3,
+              "competencies": [
+                "Siklus akuntansi"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Akuntansi Keuangan Menengah",
+              "credits": 3,
+              "competencies": [
+                "PSAK dasar"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Akuntansi Biaya",
+              "credits": 3,
+              "competencies": [
+                "Penentuan harga pokok"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Perpajakan",
+              "credits": 3,
+              "competencies": [
+                "PPh & PPN"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Auditing",
+              "credits": 3,
+              "competencies": [
+                "Prosedur audit"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Akuntansi Manajemen",
+              "credits": 3,
+              "competencies": [
+                "Penganggaran"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Akuntan Publik",
+              "industry": "Kantor Akuntan",
+              "salary_range": "Rp 7-12 juta"
+            },
+            {
+              "position": "Staf Keuangan",
+              "industry": "Korporasi",
+              "salary_range": "Rp 6-10 juta"
+            },
+            {
+              "position": "Konsultan Pajak",
+              "industry": "Jasa Pajak",
+              "salary_range": "Rp 6-14 juta"
+            }
+          ]
+        },
+        {
+          "id": "ui-ilmu-hukum",
+          "name": "Ilmu Hukum",
+          "degree": "S1",
+          "faculty": "Fakultas Hukum",
+          "accreditation": "Unggul",
+          "description": "Program hukum paling bergengsi di Indonesia dengan tradisi akademik kuat, mencakup hukum tata negara, pidana, perdata, dan internasional.",
+          "competencies": [
+            "Berpikir hukum analitis",
+            "Legal drafting",
+            "Advokasi & litigasi",
+            "Hukum internasional"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Ilmu Hukum",
+              "credits": 3,
+              "competencies": [
+                "Norma hukum"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Hukum Tata Negara",
+              "credits": 3,
+              "competencies": [
+                "Konstitusi"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Hukum Perdata",
+              "credits": 4,
+              "competencies": [
+                "Perikatan"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Hukum Pidana",
+              "credits": 4,
+              "competencies": [
+                "Delik"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Hukum Administrasi Negara",
+              "credits": 3,
+              "competencies": [
+                "Keputusan administratif"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Hukum Internasional",
+              "credits": 3,
+              "competencies": [
+                "Hukum global"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Advokat",
+              "industry": "Firma Hukum",
+              "salary_range": "Rp 8-20 juta"
+            },
+            {
+              "position": "Legal Counsel",
+              "industry": "Korporasi Multinasional",
+              "salary_range": "Rp 10-22 juta"
+            },
+            {
+              "position": "Diplomat/ASN",
+              "industry": "Pemerintahan",
+              "salary_range": "Rp 5-12 juta"
+            }
+          ]
+        },
+        {
+          "id": "ui-psikologi",
+          "name": "Psikologi",
+          "degree": "S1",
+          "faculty": "Fakultas Psikologi",
+          "accreditation": "Unggul",
+          "description": "Mempelajari perilaku manusia secara ilmiah: asesmen, perkembangan, klinis, serta psikologi industri dan organisasi.",
+          "competencies": [
+            "Asesmen psikologis",
+            "Metodologi penelitian",
+            "Psikologi industri",
+            "Konseling dasar"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Psikologi",
+              "credits": 3,
+              "competencies": [
+                "Aliran psikologi"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Psikologi Perkembangan",
+              "credits": 3,
+              "competencies": [
+                "Tahap perkembangan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Psikometri",
+              "credits": 3,
+              "competencies": [
+                "Validitas & reliabilitas"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Psikologi Sosial",
+              "credits": 3,
+              "competencies": [
+                "Perilaku kelompok"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Psikologi Industri & Organisasi",
+              "credits": 3,
+              "competencies": [
+                "Rekrutmen"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Modifikasi Perilaku",
+              "credits": 3,
+              "competencies": [
+                "Intervensi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "HR Specialist",
+              "industry": "Korporasi",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "People Analyst",
+              "industry": "Teknologi",
+              "salary_range": "Rp 8-14 juta"
+            },
+            {
+              "position": "Asisten Psikolog",
+              "industry": "Klinik",
+              "salary_range": "Rp 5-9 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itb",
+      "name": "Institut Teknologi Bandung",
+      "country": "Indonesia",
+      "city": "Bandung",
+      "ranking": 2,
+      "profile": "Kampus teknik terkemuka dengan tradisi riset dan rekayasa; banyak kolaborasi industri dan startup teknologi.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat (IPA diutamakan)",
+        "Lolos SNBP, SNBT, atau seleksi mandiri ITB",
+        "Lulus tes kesehatan untuk program tertentu"
+      ],
+      "website": "https://itb.ac.id",
+      "programs": [
+        {
+          "id": "itb-teknik-informatika",
+          "name": "Teknik Informatika",
+          "degree": "S1",
+          "faculty": "Sekolah Teknik Elektro dan Informatika",
+          "accreditation": "Unggul",
+          "description": "Mendalami rekayasa perangkat lunak, sistem cerdas, jaringan, dan komputasi berkinerja tinggi.",
+          "competencies": [
+            "Rekayasa perangkat lunak",
+            "Sistem cerdas",
+            "Jaringan & keamanan",
+            "Komputasi awan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Dasar Pemrograman",
+              "credits": 4,
+              "competencies": [
+                "Pemrograman"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Algoritma & Struktur Data",
+              "credits": 4,
+              "competencies": [
+                "Algoritma efisien"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Organisasi & Arsitektur Komputer",
+              "credits": 3,
+              "competencies": [
+                "Arsitektur sistem"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Sistem Operasi",
+              "credits": 3,
+              "competencies": [
+                "Manajemen proses"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Jaringan Komputer",
+              "credits": 3,
+              "competencies": [
+                "Protokol jaringan"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Sistem Cerdas",
+              "credits": 3,
+              "competencies": [
+                "Machine learning"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Backend Engineer",
+              "industry": "Teknologi",
+              "salary_range": "Rp 10-20 juta"
+            },
+            {
+              "position": "DevOps Engineer",
+              "industry": "Cloud",
+              "salary_range": "Rp 12-20 juta"
+            },
+            {
+              "position": "Data Engineer",
+              "industry": "Data & AI",
+              "salary_range": "Rp 11-19 juta"
+            }
+          ]
+        },
+        {
+          "id": "itb-teknik-sipil",
+          "name": "Teknik Sipil",
+          "degree": "S1",
+          "faculty": "Fakultas Teknik Sipil dan Lingkungan",
+          "accreditation": "Unggul",
+          "description": "Merancang dan memelihara infrastruktur: struktur, jalan, jembatan, dan pengelolaan sumber daya air.",
+          "competencies": [
+            "Perancangan struktur",
+            "Manajemen konstruksi",
+            "Geoteknik",
+            "Manajemen sumber daya air"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Mekanika Statika",
+              "credits": 3,
+              "competencies": [
+                "Analisis gaya"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Mekanika Bahan",
+              "credits": 3,
+              "competencies": [
+                "Tegangan & regangan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Analisis Struktur",
+              "credits": 3,
+              "competencies": [
+                "Analisis rangka"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Geoteknik",
+              "credits": 3,
+              "competencies": [
+                "Sifat tanah"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Struktur Beton",
+              "credits": 3,
+              "competencies": [
+                "Perancangan beton"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Manajemen Konstruksi",
+              "credits": 3,
+              "competencies": [
+                "Penjadwalan proyek"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Site Engineer",
+              "industry": "Konstruksi",
+              "salary_range": "Rp 7-13 juta"
+            },
+            {
+              "position": "Structural Engineer",
+              "industry": "Konsultan",
+              "salary_range": "Rp 8-16 juta"
+            },
+            {
+              "position": "Quantity Surveyor",
+              "industry": "Properti",
+              "salary_range": "Rp 7-12 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ugm",
+      "name": "Universitas Gadjah Mada",
+      "country": "Indonesia",
+      "city": "Yogyakarta",
+      "ranking": 3,
+      "profile": "Kampus nasional dengan cakupan bidang sangat luas, terkenal pada ilmu sosial, psikologi, dan pertanian.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Lolos SNBP, SNBT, atau UTUL UGM",
+        "Memenuhi ambang nilai per program studi"
+      ],
+      "website": "https://ugm.ac.id",
+      "programs": [
+        {
+          "id": "ugm-teknologi-informasi",
+          "name": "Teknologi Informasi",
+          "degree": "S1",
+          "faculty": "Fakultas Teknik",
+          "accreditation": "Unggul",
+          "description": "Menggabungkan ilmu komputer dan sistem informasi untuk membangun solusi digital yang berorientasi pengguna.",
+          "competencies": [
+            "Pengembangan aplikasi",
+            "Analisis kebutuhan pengguna",
+            "Basis data",
+            "Interaksi manusia-komputer"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Algoritma & Pemrograman",
+              "credits": 3,
+              "competencies": [
+                "Pemrograman dasar"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Basis Data",
+              "credits": 3,
+              "competencies": [
+                "Perancangan database"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Pemrograman Web",
+              "credits": 3,
+              "competencies": [
+                "Aplikasi web"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Interaksi Manusia & Komputer",
+              "credits": 3,
+              "competencies": [
+                "Desain antarmuka"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Rekayasa Perangkat Lunak",
+              "credits": 3,
+              "competencies": [
+                "Siklus pengembangan"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Keamanan Informasi",
+              "credits": 3,
+              "competencies": [
+                "Dasar kriptografi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Web Developer",
+              "industry": "Teknologi",
+              "salary_range": "Rp 7-14 juta"
+            },
+            {
+              "position": "UI/UX Designer",
+              "industry": "Produk Digital",
+              "salary_range": "Rp 8-15 juta"
+            },
+            {
+              "position": "IT Consultant",
+              "industry": "Konsultan",
+              "salary_range": "Rp 8-16 juta"
+            }
+          ]
+        },
+        {
+          "id": "ugm-psikologi",
+          "name": "Psikologi",
+          "degree": "S1",
+          "faculty": "Fakultas Psikologi",
+          "accreditation": "Unggul",
+          "description": "Mempelajari perilaku manusia: perkembangan, klinis, industri-organisasi, dan psikometri.",
+          "competencies": [
+            "Asesmen psikologis",
+            "Psikologi industri & organisasi",
+            "Metodologi penelitian",
+            "Konseling dasar"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Psikologi",
+              "credits": 3,
+              "competencies": [
+                "Aliran psikologi"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Psikologi Perkembangan",
+              "credits": 3,
+              "competencies": [
+                "Tahap perkembangan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Psikometri",
+              "credits": 3,
+              "competencies": [
+                "Validitas & reliabilitas"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Psikologi Industri & Organisasi",
+              "credits": 3,
+              "competencies": [
+                "Rekrutmen & motivasi"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Metode Penelitian Kuantitatif",
+              "credits": 3,
+              "competencies": [
+                "Desain eksperimen"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Konseling",
+              "credits": 3,
+              "competencies": [
+                "Teknik wawancara"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "HR Specialist",
+              "industry": "Korporasi",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "Asisten Psikolog",
+              "industry": "Klinik",
+              "salary_range": "Rp 5-9 juta"
+            },
+            {
+              "position": "People Analyst",
+              "industry": "Teknologi",
+              "salary_range": "Rp 8-14 juta"
+            }
+          ]
+        },
+        {
+          "id": "ugm-ilmu-hukum",
+          "name": "Ilmu Hukum",
+          "degree": "S1",
+          "faculty": "Fakultas Hukum",
+          "accreditation": "Unggul",
+          "description": "Kombinasi hukum positif Indonesia dan kajian kritis, kuat pada hukum adat, agraria, serta hukum internasional.",
+          "competencies": [
+            "Analisis hukum",
+            "Legal drafting",
+            "Advokasi",
+            "Hukum agraria & lingkungan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Ilmu Hukum",
+              "credits": 3,
+              "competencies": [
+                "Dasar hukum"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Hukum Perdata",
+              "credits": 4,
+              "competencies": [
+                "Perikatan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Hukum Pidana",
+              "credits": 4,
+              "competencies": [
+                "Delik"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Hukum Agraria",
+              "credits": 3,
+              "competencies": [
+                "Hak atas tanah"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Hukum Internasional",
+              "credits": 3,
+              "competencies": [
+                "Traktat"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Hukum Lingkungan",
+              "credits": 3,
+              "competencies": [
+                "Perizinan lingkungan"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Legal Officer",
+              "industry": "Korporasi",
+              "salary_range": "Rp 7-13 juta"
+            },
+            {
+              "position": "Advokat",
+              "industry": "Firma Hukum",
+              "salary_range": "Rp 6-15 juta"
+            },
+            {
+              "position": "Analis Kebijakan",
+              "industry": "Pemerintahan/NGO",
+              "salary_range": "Rp 6-12 juta"
+            }
+          ]
+        },
+        {
+          "id": "ugm-manajemen",
+          "name": "Manajemen",
+          "degree": "S1",
+          "faculty": "Fakultas Ekonomi dan Bisnis",
+          "accreditation": "Unggul",
+          "description": "Mengembangkan kemampuan pengambilan keputusan bisnis: keuangan, pemasaran, operasi, dan sumber daya manusia.",
+          "competencies": [
+            "Analisis keuangan",
+            "Strategi pemasaran",
+            "Manajemen operasi",
+            "Kepemimpinan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Manajemen",
+              "credits": 3,
+              "competencies": [
+                "Fungsi manajemen"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Akuntansi Manajemen",
+              "credits": 3,
+              "competencies": [
+                "Informasi biaya"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Manajemen Pemasaran",
+              "credits": 3,
+              "competencies": [
+                "Riset pasar"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Manajemen Keuangan",
+              "credits": 3,
+              "competencies": [
+                "Valuasi"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Manajemen Operasi",
+              "credits": 3,
+              "competencies": [
+                "Efisiensi proses"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Manajemen Strategik",
+              "credits": 3,
+              "competencies": [
+                "Analisis strategi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Business Analyst",
+              "industry": "Konsultan",
+              "salary_range": "Rp 7-13 juta"
+            },
+            {
+              "position": "Staf Keuangan",
+              "industry": "Perbankan",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "Management Trainee",
+              "industry": "FMCG",
+              "salary_range": "Rp 7-12 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipb",
+      "name": "IPB University",
+      "country": "Indonesia",
+      "city": "Bogor",
+      "ranking": 4,
+      "profile": "Kampus berbasis pertanian, kelautan, dan biosains; kuat pada riset pangan dan keberlanjutan.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Lolos SNBP, SNBT, atau seleksi mandiri IPB",
+        "Seleksi kesehatan untuk program tertentu"
+      ],
+      "website": "https://ipb.ac.id",
+      "programs": [
+        {
+          "id": "ipb-ilmu-komputer",
+          "name": "Ilmu Komputer",
+          "degree": "S1",
+          "faculty": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+          "accreditation": "Unggul",
+          "description": "Komputasi terapan termasuk visi komputer dan analitik data untuk sektor pangan, lingkungan, dan kesehatan.",
+          "competencies": [
+            "Pemrograman & algoritma",
+            "Analitik data",
+            "Visi komputer",
+            "Sistem terdistribusi"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Dasar Pemrograman",
+              "credits": 3,
+              "competencies": [
+                "Pemrograman"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Struktur Data",
+              "credits": 3,
+              "competencies": [
+                "Struktur data"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Basis Data",
+              "credits": 3,
+              "competencies": [
+                "SQL"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Statistika Komputasi",
+              "credits": 3,
+              "competencies": [
+                "Analisis statistik"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Pengolahan Citra Digital",
+              "credits": 3,
+              "competencies": [
+                "Visi komputer"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Kecerdasan Buatan",
+              "credits": 3,
+              "competencies": [
+                "Model AI"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Data Scientist",
+              "industry": "Teknologi",
+              "salary_range": "Rp 10-18 juta"
+            },
+            {
+              "position": "Software Developer",
+              "industry": "Agritech",
+              "salary_range": "Rp 7-13 juta"
+            },
+            {
+              "position": "GIS Analyst",
+              "industry": "Lingkungan",
+              "salary_range": "Rp 6-11 juta"
+            }
+          ]
+        },
+        {
+          "id": "ipb-agribisnis",
+          "name": "Agribisnis",
+          "degree": "S1",
+          "faculty": "Fakultas Ekonomi dan Manajemen",
+          "accreditation": "Unggul",
+          "description": "Bisnis di sektor pangan dan pertanian: rantai pasok, pemasaran, dan manajemen usaha tani.",
+          "competencies": [
+            "Manajemen rantai pasok",
+            "Pemasaran produk pertanian",
+            "Analisis usaha tani",
+            "Kewirausahaan pangan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Agribisnis",
+              "credits": 3,
+              "competencies": [
+                "Konsep agribisnis"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Ekonomi Pertanian",
+              "credits": 3,
+              "competencies": [
+                "Analisis ekonomi"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Manajemen Usaha Tani",
+              "credits": 3,
+              "competencies": [
+                "Perencanaan usaha"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Pemasaran Hasil Pertanian",
+              "credits": 3,
+              "competencies": [
+                "Strategi pemasaran"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Rantai Pasok Pangan",
+              "credits": 3,
+              "competencies": [
+                "Logistik"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Kewirausahaan Pangan",
+              "credits": 3,
+              "competencies": [
+                "Rencana bisnis"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Supply Chain Analyst",
+              "industry": "FMCG",
+              "salary_range": "Rp 6-11 juta"
+            },
+            {
+              "position": "Business Development",
+              "industry": "Agritech",
+              "salary_range": "Rp 7-12 juta"
+            },
+            {
+              "position": "Manajer Koperasi",
+              "industry": "Koperasi & UMKM",
+              "salary_range": "Rp 5-9 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telkom",
+      "name": "Universitas Telkom",
+      "country": "Indonesia",
+      "city": "Bandung",
+      "ranking": 12,
+      "profile": "Kampus swasta yang berfokus pada teknologi informasi dan telekomunikasi, dengan banyak program praktisi industri.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Mengikuti tes masuk (UTBK atau tes mandiri)",
+        "Lulus seleksi berkas"
+      ],
+      "website": "https://telkomuniversity.ac.id",
+      "programs": [
+        {
+          "id": "telkom-informatika",
+          "name": "Informatika",
+          "degree": "S1",
+          "faculty": "Fakultas Informatika",
+          "accreditation": "Unggul",
+          "description": "Fokus rekayasa perangkat lunak, data, dan keamanan siber dengan orientasi proyek nyata.",
+          "competencies": [
+            "Rekayasa perangkat lunak",
+            "Keamanan siber",
+            "Data engineering",
+            "Komputasi awan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pemrograman Dasar",
+              "credits": 3,
+              "competencies": [
+                "Dasar koding"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Struktur Data",
+              "credits": 3,
+              "competencies": [
+                "Algoritma"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Pemrograman Berorientasi Objek",
+              "credits": 3,
+              "competencies": [
+                "OOP"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Basis Data Lanjut",
+              "credits": 3,
+              "competencies": [
+                "Query optimization"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Keamanan Informasi",
+              "credits": 3,
+              "competencies": [
+                "Ethical hacking"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Rekayasa Perangkat Lunak",
+              "credits": 3,
+              "competencies": [
+                "Scrum"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Full-stack Developer",
+              "industry": "Teknologi",
+              "salary_range": "Rp 8-15 juta"
+            },
+            {
+              "position": "Security Analyst",
+              "industry": "Perbankan",
+              "salary_range": "Rp 9-16 juta"
+            },
+            {
+              "position": "QA Engineer",
+              "industry": "Produk Digital",
+              "salary_range": "Rp 7-12 juta"
+            }
+          ]
+        },
+        {
+          "id": "telkom-sistem-informasi",
+          "name": "Sistem Informasi",
+          "degree": "S1",
+          "faculty": "Fakultas Rekayasa Industri",
+          "accreditation": "Unggul",
+          "description": "Menjembatani kebutuhan bisnis dan solusi teknologi: analisis proses, perancangan sistem, dan tata kelola TI.",
+          "competencies": [
+            "Analisis proses bisnis",
+            "Perancangan sistem",
+            "Tata kelola TI",
+            "Manajemen proyek"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Konsep Sistem Informasi",
+              "credits": 3,
+              "competencies": [
+                "Peran SI"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Basis Data",
+              "credits": 3,
+              "competencies": [
+                "Pemodelan data"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Proses Bisnis",
+              "credits": 3,
+              "competencies": [
+                "BPMN"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Perancangan Sistem Informasi",
+              "credits": 3,
+              "competencies": [
+                "UML"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Tata Kelola TI",
+              "credits": 3,
+              "competencies": [
+                "COBIT"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Manajemen Proyek SI",
+              "credits": 3,
+              "competencies": [
+                "Perencanaan proyek"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Business Analyst",
+              "industry": "Konsultan",
+              "salary_range": "Rp 7-12 juta"
+            },
+            {
+              "position": "Product Owner",
+              "industry": "Teknologi",
+              "salary_range": "Rp 9-16 juta"
+            },
+            {
+              "position": "IT Auditor",
+              "industry": "Audit",
+              "salary_range": "Rp 7-13 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binus",
+      "name": "Bina Nusantara University",
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "ranking": 15,
+      "profile": "Kampus swasta besar dengan kurikulum berbasis industri teknologi dan jaringan mitra global.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Tes masuk BINUS atau nilai UTBK",
+        "Wawancara untuk program tertentu"
+      ],
+      "website": "https://binus.ac.id",
+      "programs": [
+        {
+          "id": "binus-computer-science",
+          "name": "Computer Science",
+          "degree": "S1",
+          "faculty": "School of Computer Science",
+          "accreditation": "Unggul",
+          "description": "Ilmu komputer dengan penekanan pada pengembangan aplikasi, AI, dan teknologi cloud.",
+          "competencies": [
+            "Pengembangan aplikasi",
+            "Kecerdasan buatan",
+            "Cloud computing",
+            "Mobile development"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Programming Fundamentals",
+              "credits": 3,
+              "competencies": [
+                "Dasar pemrograman"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Data Structures",
+              "credits": 3,
+              "competencies": [
+                "Struktur data"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Database Systems",
+              "credits": 3,
+              "competencies": [
+                "SQL"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Artificial Intelligence",
+              "credits": 3,
+              "competencies": [
+                "AI dasar"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Cloud Computing",
+              "credits": 3,
+              "competencies": [
+                "Layanan cloud"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Mobile Application Development",
+              "credits": 3,
+              "competencies": [
+                "Aplikasi mobile"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Mobile Developer",
+              "industry": "Teknologi",
+              "salary_range": "Rp 8-15 juta"
+            },
+            {
+              "position": "AI Engineer",
+              "industry": "AI & Data",
+              "salary_range": "Rp 12-20 juta"
+            },
+            {
+              "position": "Startup Founder",
+              "industry": "Kewirausahaan",
+              "salary_range": "Variatif"
+            }
+          ]
+        },
+        {
+          "id": "binus-sistem-informasi",
+          "name": "Sistem Informasi",
+          "degree": "S1",
+          "faculty": "School of Information Systems",
+          "accreditation": "Unggul",
+          "description": "Mengelola sistem informasi perusahaan: perencanaan, implementasi, dan evaluasi investasi TI.",
+          "competencies": [
+            "Perencanaan strategi SI",
+            "Analisis data bisnis",
+            "Manajemen proyek",
+            "Konsultasi TI"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Introduction to Information Systems",
+              "credits": 3,
+              "competencies": [
+                "Peran SI"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Database Design",
+              "credits": 3,
+              "competencies": [
+                "Perancangan DB"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Business Process Management",
+              "credits": 3,
+              "competencies": [
+                "Pemetaan proses"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Data Analytics",
+              "credits": 3,
+              "competencies": [
+                "Visualisasi data"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "IT Project Management",
+              "credits": 3,
+              "competencies": [
+                "Manajemen proyek"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Enterprise Systems",
+              "credits": 3,
+              "competencies": [
+                "ERP"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Data Analyst",
+              "industry": "E-commerce",
+              "salary_range": "Rp 8-14 juta"
+            },
+            {
+              "position": "ERP Consultant",
+              "industry": "Konsultan",
+              "salary_range": "Rp 9-16 juta"
+            },
+            {
+              "position": "IT Business Partner",
+              "industry": "Korporasi",
+              "salary_range": "Rp 10-17 juta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nus",
+      "name": "National University of Singapore",
+      "country": "Singapura",
+      "city": "Singapore",
+      "ranking": 8,
+      "profile": "Universitas riset terkemuka di Asia dengan banyak program double degree dan kolaborasi industri global.",
+      "admission_requirements": [
+        "Ijazah SMA/setara dengan nilai sangat baik",
+        "IELTS 6.5 atau TOEFL iBT 92",
+        "Esai dan surat rekomendasi",
+        "Beberapa program memerlukan tes tambahan"
+      ],
+      "website": "https://nus.edu.sg",
+      "programs": [
+        {
+          "id": "nus-computer-science",
+          "name": "Computer Science",
+          "degree": "S1",
+          "faculty": "School of Computing",
+          "accreditation": "Internasional",
+          "description": "Program ilmu komputer berstandar internasional dengan penekanan riset dan proyek industri.",
+          "competencies": [
+            "Algoritma lanjut",
+            "Sistem terdistribusi",
+            "Machine learning",
+            "Rekayasa perangkat lunak"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Programming Methodology",
+              "credits": 4,
+              "competencies": [
+                "Pemrograman"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Data Structures and Algorithms",
+              "credits": 4,
+              "competencies": [
+                "Algoritma"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Computer Organisation",
+              "credits": 4,
+              "competencies": [
+                "Arsitektur"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Database Systems",
+              "credits": 4,
+              "competencies": [
+                "Basis data"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Machine Learning",
+              "credits": 4,
+              "competencies": [
+                "Model ML"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Software Engineering",
+              "credits": 4,
+              "competencies": [
+                "Rekayasa perangkat lunak"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Software Engineer",
+              "industry": "Teknologi Global",
+              "salary_range": "SGD 5.000-8.000/bulan"
+            },
+            {
+              "position": "Research Engineer",
+              "industry": "Riset",
+              "salary_range": "SGD 5.500-9.000/bulan"
+            },
+            {
+              "position": "Product Manager",
+              "industry": "Teknologi",
+              "salary_range": "SGD 6.000-10.000/bulan"
+            }
+          ]
+        },
+        {
+          "id": "nus-business",
+          "name": "Business Administration",
+          "degree": "S1",
+          "faculty": "NUS Business School",
+          "accreditation": "Internasional",
+          "description": "Program bisnis dengan pendekatan analitis: keuangan, pemasaran, strategi, dan analitik bisnis.",
+          "competencies": [
+            "Analisis keuangan",
+            "Strategi bisnis",
+            "Analitik bisnis",
+            "Manajemen operasi"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Principles of Management",
+              "credits": 4,
+              "competencies": [
+                "Fungsi manajemen"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Financial Accounting",
+              "credits": 4,
+              "competencies": [
+                "Laporan keuangan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Marketing Management",
+              "credits": 4,
+              "competencies": [
+                "Strategi pemasaran"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Business Analytics",
+              "credits": 4,
+              "competencies": [
+                "Analitik data"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Corporate Finance",
+              "credits": 4,
+              "competencies": [
+                "Valuasi"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Strategic Management",
+              "credits": 4,
+              "competencies": [
+                "Analisis strategi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Management Consultant",
+              "industry": "Konsultan",
+              "salary_range": "SGD 6.000-9.000/bulan"
+            },
+            {
+              "position": "Investment Analyst",
+              "industry": "Keuangan",
+              "salary_range": "SGD 6.500-10.000/bulan"
+            },
+            {
+              "position": "Business Analyst",
+              "industry": "Teknologi",
+              "salary_range": "SGD 5.500-8.500/bulan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "undip",
+      "name": "Universitas Diponegoro",
+      "country": "Indonesia",
+      "city": "Semarang",
+      "ranking": 6,
+      "profile": "Kampus negeri dengan fakultas hukum dan teknik yang kuat, banyak kerja sama dengan pemerintah daerah dan industri maritim.",
+      "admission_requirements": [
+        "Lulusan SMA/SMK sederajat",
+        "Lolos SNBP, SNBT, atau seleksi mandiri UNDIP",
+        "Memenuhi ambang nilai program studi"
+      ],
+      "website": "https://undip.ac.id",
+      "programs": [
+        {
+          "id": "undip-ilmu-hukum",
+          "name": "Ilmu Hukum",
+          "degree": "S1",
+          "faculty": "Fakultas Hukum",
+          "accreditation": "Unggul",
+          "description": "Fokus pada hukum pidana, perdata, dan hukum laut sesuai potensi maritim Indonesia.",
+          "competencies": [
+            "Legal drafting",
+            "Litigasi",
+            "Hukum laut",
+            "Analisis putusan"
+          ],
+          "courses": [
+            {
+              "semester": 1,
+              "name": "Pengantar Ilmu Hukum",
+              "credits": 3,
+              "competencies": [
+                "Dasar hukum"
+              ]
+            },
+            {
+              "semester": 2,
+              "name": "Hukum Perdata",
+              "credits": 3,
+              "competencies": [
+                "Perikatan"
+              ]
+            },
+            {
+              "semester": 3,
+              "name": "Hukum Pidana",
+              "credits": 3,
+              "competencies": [
+                "Delik"
+              ]
+            },
+            {
+              "semester": 4,
+              "name": "Hukum Laut",
+              "credits": 3,
+              "competencies": [
+                "Hukum maritim"
+              ]
+            },
+            {
+              "semester": 5,
+              "name": "Hukum Acara Perdata",
+              "credits": 3,
+              "competencies": [
+                "Prosedur sidang"
+              ]
+            },
+            {
+              "semester": 6,
+              "name": "Praktik Peradilan",
+              "credits": 3,
+              "competencies": [
+                "Litigasi"
+              ]
+            }
+          ],
+          "careers": [
+            {
+              "position": "Legal Officer",
+              "industry": "Korporasi",
+              "salary_range": "Rp 6-12 juta"
+            },
+            {
+              "position": "Staf Advokat",
+              "industry": "Firma Hukum",
+              "salary_range": "Rp 5-11 juta"
+            },
+            {
+              "position": "Staf Kepatuhan",
+              "industry": "Perbankan",
+              "salary_range": "Rp 7-12 juta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

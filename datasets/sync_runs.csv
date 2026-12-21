@@ -1,0 +1,10 @@
+﻿id,started_at,finished_at,trigger,status,sources_checked,pages_fetched,candidates_found,candidates_new,error
+sync-e75e1149,2026-11-22T20:24:36,2026-11-22T20:25:06,manual,ok,5,4,3,3,
+sync-81ca14f8,2026-11-22T20:39:57,2026-11-22T20:41:05,manual,ok,8,5,13,11,
+sync-f705ed5e,2026-11-24T07:43:47,2026-11-24T07:44:52,manual,ok,8,5,11,10,
+sync-427be01c,2026-11-25T08:08:57,2026-11-25T08:10:03,on_demand,ok,8,5,6,2,
+sync-453170e8,2026-12-01T10:40:26,2026-12-01T10:41:55,manual,ok,8,4,6,6,
+sync-282d04ba,2026-12-01T10:40:40,2026-12-01T10:41:39,on_demand,ok,8,4,4,2,
+sync-699accd4,2026-12-02T08:12:21,2026-12-02T08:13:25,on_demand,ok,8,4,2,0,
+sync-12f6875c,2026-12-03T08:05:27,2026-12-03T08:06:37,on_demand,ok,8,4,6,2,
+sync-589e85f4,2026-12-03T08:06:31,2026-12-03T08:07:44,on_demand,ok,8,4,5,1,

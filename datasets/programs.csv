@@ -1,0 +1,41 @@
+﻿id,university,country,city,ranking,program,degree,faculty,accreditation,n_courses,total_credits,n_careers
+binus-computer-science,Bina Nusantara University,Indonesia,Jakarta,15,Computer Science,S1,School of Computer Science,Unggul,6,54,3
+binus-sistem-informasi,Bina Nusantara University,Indonesia,Jakarta,15,Sistem Informasi,S1,School of Information Systems,Unggul,6,54,3
+cakrawala-university-ilmu-hukum-s1,Cakrawala University,Indonesia,,,Ilmu Hukum,S1,Fakultas Hukum,A,24,216,3
+ipb-agribisnis,IPB University,Indonesia,Bogor,4,Agribisnis,S1,Fakultas Ekonomi dan Manajemen,Unggul,6,54,3
+ipb-ilmu-komputer,IPB University,Indonesia,Bogor,4,Ilmu Komputer,S1,Fakultas Matematika dan Ilmu Pengetahuan Alam,Unggul,6,54,3
+itb-teknik-informatika,Institut Teknologi Bandung,Indonesia,Bandung,2,Teknik Informatika,S1,Sekolah Teknik Elektro dan Informatika,Unggul,6,60,3
+itb-teknik-sipil,Institut Teknologi Bandung,Indonesia,Bandung,2,Teknik Sipil,S1,Fakultas Teknik Sipil dan Lingkungan,Unggul,6,54,3
+nus-business,National University of Singapore,Singapura,Singapore,8,Business Administration,S1,NUS Business School,Internasional,6,72,3
+nus-computer-science,National University of Singapore,Singapura,Singapore,8,Computer Science,S1,School of Computing,Internasional,6,72,3
+undip-ilmu-hukum,Universitas Diponegoro,Indonesia,Semarang,6,Ilmu Hukum,S1,Fakultas Hukum,Unggul,6,54,3
+universitas-diponegoro-magister-akuntansi-s2,Universitas Diponegoro,Indonesia,Semarang,,Magister Akuntansi,S2,Fakultas Ekonomika dan Bisnis,,20,69,0
+ugm-ilmu-hukum,Universitas Gadjah Mada,Indonesia,Yogyakarta,3,Ilmu Hukum,S1,Fakultas Hukum,Unggul,6,60,3
+ugm-manajemen,Universitas Gadjah Mada,Indonesia,Yogyakarta,3,Manajemen,S1,Fakultas Ekonomi dan Bisnis,Unggul,6,54,3
+ugm-psikologi,Universitas Gadjah Mada,Indonesia,Yogyakarta,3,Psikologi,S1,Fakultas Psikologi,Unggul,6,54,3
+ugm-teknologi-informasi,Universitas Gadjah Mada,Indonesia,Yogyakarta,3,Teknologi Informasi,S1,Fakultas Teknik,Unggul,6,54,3
+ui-akuntansi,Universitas Indonesia,Indonesia,Depok,1,Akuntansi,S1,Fakultas Ekonomi dan Bisnis,Unggul,6,54,3
+ui-ilmu-hukum,Universitas Indonesia,Indonesia,Depok,1,Ilmu Hukum,S1,Fakultas Hukum,Unggul,6,60,3
+ui-ilmu-komputer,Universitas Indonesia,Indonesia,Depok,1,Ilmu Komputer,S1,Fakultas Ilmu Komputer,Unggul,6,60,3
+universitas-indonesia-perencanaan-wilayah-dan-kota-s2,Universitas Indonesia,Indonesia,,,Perencanaan Wilayah dan Kota,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+ui-psikologi,Universitas Indonesia,Indonesia,Depok,1,Psikologi,S1,Fakultas Psikologi,Unggul,6,54,3
+universitas-indonesia-teknik-elektro-s2,Universitas Indonesia,Indonesia,,,Teknik Elektro,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+universitas-indonesia-teknik-mesin-s2,Universitas Indonesia,Indonesia,,,Teknik Mesin,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+universitas-indonesia-teknik-metalurgi-material-s2,Universitas Indonesia,Indonesia,,,Teknik Metalurgi & Material,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+universitas-indonesia-teknik-sipil-s2,Universitas Indonesia,Indonesia,,,Teknik Sipil,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+universitas-indonesia-teknik-sistem-energi-s2,Universitas Indonesia,Indonesia,,,Teknik Sistem Energi,S2,Fakultas Teknik Universitas Indonesia,,0,0,0
+uib-akuntansi,Universitas Internasional Batam,Indonesia,Batam,,Akuntansi,S1,Fakultas Ekonomi dan Bisnis,Baik Sekali,6,54,3
+uib-ilmu-hukum,Universitas Internasional Batam,Indonesia,Batam,,Ilmu Hukum,S1,Fakultas Hukum,Baik Sekali,6,54,3
+uib-manajemen,Universitas Internasional Batam,Indonesia,Batam,,Manajemen,S1,Fakultas Ekonomi dan Bisnis,Baik Sekali,6,54,3
+uib-sistem-informasi,Universitas Internasional Batam,Indonesia,Batam,,Sistem Informasi,S1,Fakultas Ilmu Komputer,Baik Sekali,6,54,3
+universitas-islam-as-syafi-iyah-ilmu-hukum-s1,Universitas Islam As‑Syafi'iyah,Indonesia,,,Ilmu Hukum,S1,F. HUKUM,,0,0,0
+universitas-jember-rekayasa-perancangan-mekanik-s2,Universitas Jember,Indonesia,,,Rekayasa Perancangan Mekanik,S2,,Unggul,0,0,0
+universitas-jember-teknik-kimia-s1,Universitas Jember,Indonesia,,,Teknik Kimia,S1,,Baik,0,0,0
+universitas-jember-teknik-konstruksi-perkapalan-s1,Universitas Jember,Indonesia,,,Teknik Konstruksi Perkapalan,S1,,Baik,0,0,0
+universitas-jember-teknik-mesin-s1,Universitas Jember,Indonesia,,,Teknik Mesin,S1,,Unggul,24,51,0
+universitas-jember-teknik-mesin-s2,Universitas Jember,Indonesia,,,Teknik Mesin,S2,,Unggul,0,0,0
+universitas-jember-teknik-perminyakan-s1,Universitas Jember,Indonesia,,,Teknik Perminyakan,S1,,Baik,0,0,0
+universitas-negeri-surabaya-s2-teknik-mesin-s2,Universitas Negeri Surabaya,Indonesia,Surabaya,,S2 Teknik Mesin,S2,,,0,0,0
+universitas-pancasakti-tegal-ilmu-hukum-s1,Universitas Pancasakti Tegal,Indonesia,Tegal,,Ilmu Hukum,S1,Fakultas Hukum,Unggul,24,60,0
+telkom-informatika,Universitas Telkom,Indonesia,Bandung,12,Informatika,S1,Fakultas Informatika,Unggul,6,54,3
+telkom-sistem-informasi,Universitas Telkom,Indonesia,Bandung,12,Sistem Informasi,S1,Fakultas Rekayasa Industri,Unggul,6,54,3

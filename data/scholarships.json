@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "catatan": "Katalog terkurasi manual dari situs resmi penyedia (Opsi A). Perbarui berkas ini lalu restart backend; seed mendeteksi perubahan lewat hash.",
+  "scholarships": [
+    {
+      "id": "kip-kuliah",
+      "name": "KIP Kuliah Merdeka",
+      "provider": "Kemendikbudristek",
+      "country": "Indonesia",
+      "degree_levels": [
+        "D3",
+        "D4",
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 0.0,
+      "funding": "Pembebasan biaya kuliah + bantuan biaya hidup per semester",
+      "funding_amount": 12000000,
+      "deadline": "2027-04-30",
+      "requirements": [
+        "Mahasiswa baru atau sedang menempuh semester awal",
+        "Berasal dari keluarga ekonomi kurang mampu (DTKS/PKH/KIP)",
+        "Tidak sedang menerima beasiswa lain"
+      ],
+      "benefits": [
+        "Bebas biaya kuliah",
+        "Bantuan biaya hidup",
+        "Prioritas bantuan UKT"
+      ],
+      "language_requirement": null,
+      "source_url": "https://kip-kuliah.kemdikbud.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "beasiswa-unggulan",
+      "name": "Beasiswa Unggulan",
+      "provider": "Kemendikbudristek",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya pendidikan + biaya hidup + buku",
+      "funding_amount": 30000000,
+      "deadline": "2027-03-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Prestasi akademik atau non-akademik tingkat nasional/internasional",
+        "Surat rekomendasi dari kampus",
+        "Esai rencana studi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Biaya hidup bulanan",
+        "Dukungan penelitian"
+      ],
+      "language_requirement": "TOEFL ITP 500",
+      "source_url": "https://beasiswaunggulan.kemdikbud.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "lpdp-dalam-negeri",
+      "name": "LPDP Beasiswa Dalam Negeri",
+      "provider": "LPDP Kemenkeu",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + biaya hidup + tunjangan buku dan penelitian",
+      "funding_amount": 150000000,
+      "deadline": "2027-02-28",
+      "requirements": [
+        "IPK minimal 3.00 (S1) untuk pendaftar magister",
+        "Usia maksimal 35 tahun (S2) dan 47 tahun (S3)",
+        "TOEFL ITP minimal 500 atau IELTS 5.5",
+        "Esai kontribusi untuk Indonesia",
+        "Surat rekomendasi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Biaya hidup bulanan",
+        "Dana penelitian",
+        "Asuransi"
+      ],
+      "language_requirement": "TOEFL ITP 500 / IELTS 5.5",
+      "source_url": "https://lpdp.kemenkeu.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "lpdp-luar-negeri",
+      "name": "LPDP Beasiswa Luar Negeri",
+      "provider": "LPDP Kemenkeu",
+      "country": "Luar Negeri",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah, biaya hidup, tiket pesawat, dan asuransi",
+      "funding_amount": 500000000,
+      "deadline": "2027-02-28",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Universitas tujuan harus masuk daftar LPDP",
+        "IELTS minimal 6.5 atau TOEFL iBT 80",
+        "LoA atau surat keterangan pendaftaran",
+        "Esai kontribusi dan rencana studi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Biaya hidup sesuai negara",
+        "Tiket pesawat pulang-pergi",
+        "Asuransi kesehatan"
+      ],
+      "language_requirement": "IELTS 6.5 / TOEFL iBT 80",
+      "source_url": "https://lpdp.kemenkeu.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "beasiswa-indonesia-bangkit",
+      "name": "Beasiswa Indonesia Bangkit",
+      "provider": "Kementerian Agama",
+      "country": "Luar Negeri",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya pendidikan + biaya hidup + visa",
+      "funding_amount": 250000000,
+      "deadline": "2027-05-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Pernah aktif di organisasi keagamaan atau sosial",
+        "Rekomendasi dari pimpinan lembaga",
+        "Esai rencana studi"
+      ],
+      "benefits": [
+        "Biaya kuliah",
+        "Biaya hidup",
+        "Dukungan keberangkatan"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://kemenag.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "aas-australia",
+      "name": "Australia Awards Scholarship",
+      "provider": "Pemerintah Australia",
+      "country": "Australia",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 2.9,
+      "funding": "Biaya kuliah penuh, biaya hidup, asuransi, dan tiket",
+      "funding_amount": 600000000,
+      "deadline": "2027-04-30",
+      "requirements": [
+        "IPK minimal 2.90",
+        "IELTS minimal 6.5",
+        "Pengalaman kerja atau organisasi minimal 2 tahun",
+        "Esai rencana studi dan kontribusi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan hidup bulanan",
+        "Asuransi kesehatan",
+        "Program pengembangan kepemimpinan"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://australiaawardsindonesia.org",
+      "apply_url": null
+    },
+    {
+      "id": "chevening",
+      "name": "Chevening Scholarship",
+      "provider": "Pemerintah Inggris",
+      "country": "Inggris",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah penuh + biaya hidup + tiket",
+      "funding_amount": 700000000,
+      "deadline": "2027-11-05",
+      "requirements": [
+        "IPK minimal 3.00",
+        "IELTS minimal 6.5 (komponen 5.5)",
+        "Pengalaman kerja minimal 2 tahun",
+        "Empat esai: kepemimpinan, jaringan, rencana studi, karier"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Biaya hidup bulanan",
+        "Tiket pesawat",
+        "Jaringan alumni global"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://www.chevening.org",
+      "apply_url": null
+    },
+    {
+      "id": "erasmus-mundus",
+      "name": "Erasmus Mundus Joint Master",
+      "provider": "Uni Eropa",
+      "country": "Uni Eropa",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "Teknik",
+        "Sains",
+        "Ekonomi",
+        "Sosial"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan hidup + biaya perjalanan",
+      "funding_amount": 450000000,
+      "deadline": "2027-01-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "IELTS 6.5 atau TOEFL iBT 90",
+        "Dua surat rekomendasi akademik",
+        "Motivation letter"
+      ],
+      "benefits": [
+        "Kuliah di dua negara Eropa",
+        "Tunjangan hidup bulanan",
+        "Biaya perjalanan",
+        "Gelar ganda"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://erasmus-plus.ec.europa.eu",
+      "apply_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+    },
+    {
+      "id": "daad-epos",
+      "name": "DAAD EPOS",
+      "provider": "DAAD Jerman",
+      "country": "Jerman",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "Teknik",
+        "Sains",
+        "Ekonomi",
+        "Lingkungan"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan bulanan + asuransi",
+      "funding_amount": 350000000,
+      "deadline": "2027-08-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Pengalaman kerja minimal 2 tahun",
+        "IELTS 6.0 atau TOEFL iBT 80",
+        "Rencana studi terkait pembangunan"
+      ],
+      "benefits": [
+        "Tunjangan bulanan",
+        "Asuransi",
+        "Kursus bahasa Jerman",
+        "Dana penelitian"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://www.daad.de",
+      "apply_url": null
+    },
+    {
+      "id": "mext-jepang",
+      "name": "MEXT Scholarship",
+      "provider": "Pemerintah Jepang",
+      "country": "Jepang",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.2,
+      "funding": "Biaya kuliah penuh + tunjangan bulanan + tiket",
+      "funding_amount": 200000000,
+      "deadline": "2027-06-30",
+      "requirements": [
+        "IPK minimal 3.20",
+        "Usia maksimal 24 tahun (S1) atau 34 tahun (S2)",
+        "Lulus seleksi tertulis dan wawancara",
+        "Bersedia belajar bahasa Jepang"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan bulanan",
+        "Tiket pesawat",
+        "Kursus bahasa Jepang"
+      ],
+      "language_requirement": "JLPT N2 (diutamakan)",
+      "source_url": "https://www.id.emb-japan.go.jp",
+      "apply_url": null
+    },
+    {
+      "id": "gks-korea",
+      "name": "Global Korea Scholarship",
+      "provider": "NIIED Korea Selatan",
+      "country": "Korea Selatan",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah, tunjangan hidup, dan kursus bahasa Korea",
+      "funding_amount": 180000000,
+      "deadline": "2027-09-30",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Usia di bawah 25 tahun (S1) atau 40 tahun (S2/S3)",
+        "Sehat jasmani dan rohani",
+        "Esai rencana studi dan personal statement"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan bulanan",
+        "Kursus bahasa Korea 1 tahun",
+        "Asuransi"
+      ],
+      "language_requirement": "TOEFL ITP 550 / IELTS 5.5",
+      "source_url": "https://www.studyinkorea.go.kr",
+      "apply_url": null
+    },
+    {
+      "id": "fulbright",
+      "name": "Fulbright Master Degree Program",
+      "provider": "AMINEF",
+      "country": "Amerika Serikat",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah penuh + tunjangan hidup + asuransi",
+      "funding_amount": 800000000,
+      "deadline": "2027-05-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "TOEFL iBT minimal 80",
+        "Pengalaman kerja atau organisasi",
+        "Tiga surat rekomendasi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan hidup",
+        "Asuransi",
+        "Dukungan penempatan"
+      ],
+      "language_requirement": "TOEFL iBT 80",
+      "source_url": "https://www.aminef.or.id",
+      "apply_url": "https://www.aminef.or.id/beasiswa-10-bulan-di-amerika-serikat/"
+    },
+    {
+      "id": "turkiye-burslari",
+      "name": "Türkiye Bursları",
+      "provider": "Pemerintah Turki",
+      "country": "Turki",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan hidup + tiket + asrama",
+      "funding_amount": 150000000,
+      "deadline": "2027-02-20",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Usia maksimal 21 tahun (S1) atau 30 tahun (S2)",
+        "Esai dan surat rekomendasi",
+        "Wawancara daring"
+      ],
+      "benefits": [
+        "Biaya kuliah",
+        "Tunjangan bulanan",
+        "Asrama",
+        "Kursus bahasa Turki",
+        "Tiket"
+      ],
+      "language_requirement": "TOEFL ITP 500",
+      "source_url": "https://turkiyeburslari.gov.tr",
+      "apply_url": "https://turkiyeburslari.gov.tr/en/application"
+    },
+    {
+      "id": "brunei-scholarship",
+      "name": "Brunei Darussalam Government Scholarship",
+      "provider": "Pemerintah Brunei",
+      "country": "Brunei Darussalam",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan bulanan + tiket",
+      "funding_amount": 120000000,
+      "deadline": "2027-02-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Usia maksimal 25 tahun",
+        "IELTS 6.0",
+        "Rekomendasi akademik"
+      ],
+      "benefits": [
+        "Biaya kuliah",
+        "Tunjangan bulanan",
+        "Tiket pesawat",
+        "Asrama"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://www.mfa.gov.bn",
+      "apply_url": null
+    },
+    {
+      "id": "singa-singapura",
+      "name": "Singapore International Graduate Award (SINGA)",
+      "provider": "A*STAR Singapura",
+      "country": "Singapura",
+      "degree_levels": [
+        "S3"
+      ],
+      "fields": [
+        "Sains",
+        "Teknik",
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "min_gpa": 3.5,
+      "funding": "Biaya kuliah + tunjangan bulanan + dana penelitian",
+      "funding_amount": 400000000,
+      "deadline": "2027-06-01",
+      "requirements": [
+        "IPK minimal 3.50",
+        "IELTS 6.5 atau TOEFL iBT 85",
+        "Proposal penelitian",
+        "Dua surat rekomendasi akademik"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan bulanan",
+        "Dana penelitian",
+        "Akses laboratorium"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://www.a-star.edu.sg",
+      "apply_url": null
+    },
+    {
+      "id": "tanoto-teladan",
+      "name": "Tanoto Foundation TELADAN",
+      "provider": "Tanoto Foundation",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.5,
+      "funding": "Biaya kuliah + tunjangan hidup + program pengembangan",
+      "funding_amount": 20000000,
+      "deadline": "2027-08-15",
+      "requirements": [
+        "IPK minimal 3.50",
+        "Semester 2 sampai 4",
+        "Aktif organisasi atau kegiatan sosial",
+        "Lolos seleksi wawancara"
+      ],
+      "benefits": [
+        "Bantuan biaya kuliah",
+        "Tunjangan hidup",
+        "Pelatihan kepemimpinan",
+        "Jaringan alumni"
+      ],
+      "language_requirement": null,
+      "source_url": "https://www.tanotofoundation.org",
+      "apply_url": null
+    },
+    {
+      "id": "djarum-plus",
+      "name": "Djarum Beasiswa Plus",
+      "provider": "Djarum Foundation",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Tunjangan bulanan + pelatihan soft skill",
+      "funding_amount": 8400000,
+      "deadline": "2027-07-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Sedang menempuh semester 4",
+        "Aktif di organisasi atau kegiatan sosial",
+        "Lolos seleksi berkas dan wawancara"
+      ],
+      "benefits": [
+        "Tunjangan bulanan",
+        "Pelatihan karakter",
+        "Pelatihan kepemimpinan",
+        "Jaringan nasional"
+      ],
+      "language_requirement": null,
+      "source_url": "https://www.djarumbeasiswaplus.org",
+      "apply_url": null
+    },
+    {
+      "id": "baznas",
+      "name": "Beasiswa BAZNAS",
+      "provider": "Badan Amil Zakat Nasional",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1",
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Bantuan biaya kuliah dan biaya hidup",
+      "funding_amount": 12000000,
+      "deadline": "2027-03-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Berasal dari keluarga kurang mampu",
+        "Tidak menerima beasiswa lain",
+        "Sukarelawan kegiatan sosial (diutamakan)"
+      ],
+      "benefits": [
+        "Bantuan biaya kuliah",
+        "Bantuan biaya hidup",
+        "Pembinaan sosial"
+      ],
+      "language_requirement": null,
+      "source_url": "https://baznas.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "sobat-bumi",
+      "name": "Pertamina Sobat Bumi",
+      "provider": "Pertamina Foundation",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "Teknik",
+        "Sains",
+        "Ekonomi",
+        "Lingkungan"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Bantuan biaya kuliah + tunjangan + program lingkungan",
+      "funding_amount": 15000000,
+      "deadline": "2027-01-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Semester 2 sampai 6",
+        "Peduli isu lingkungan",
+        "Proposal kegiatan sosial"
+      ],
+      "benefits": [
+        "Bantuan biaya kuliah",
+        "Tunjangan bulanan",
+        "Pelatihan",
+        "Program volunter"
+      ],
+      "language_requirement": null,
+      "source_url": "https://pertaminafoundation.org",
+      "apply_url": null
+    },
+    {
+      "id": "global-ugrad",
+      "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+      "provider": "Pemerintah Amerika Serikat",
+      "country": "Amerika Serikat",
+      "degree_levels": [
+        "D3",
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah 1 semester + asrama + tiket + tunjangan",
+      "funding_amount": 250000000,
+      "deadline": "2027-01-31",
+      "requirements": [
+        "Mahasiswa semester 2-4",
+        "IPK minimal 3.00",
+        "TOEFL iBT minimal 61",
+        "Aktif organisasi/kegiatan sosial",
+        "Esai dan surat rekomendasi"
+      ],
+      "benefits": [
+        "Kuliah 1 semester di AS",
+        "Asrama",
+        "Tiket pesawat",
+        "Asuransi"
+      ],
+      "language_requirement": "TOEFL iBT 61",
+      "source_url": "https://www.worldlearning.org/global-ugrad",
+      "apply_url": null
+    },
+    {
+      "id": "cci-amerika",
+      "name": "Community College Initiative Program",
+      "provider": "Pemerintah Amerika Serikat",
+      "country": "Amerika Serikat",
+      "degree_levels": [
+        "D3",
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 2.75,
+      "funding": "Biaya kuliah 1 tahun + asrama + tunjangan bulanan",
+      "funding_amount": 200000000,
+      "deadline": "2027-02-15",
+      "requirements": [
+        "Usia 18-24 tahun",
+        "IPK minimal 2.75",
+        "TOEFL iBT minimal 61",
+        "Berkomitmen kembali mengabdi"
+      ],
+      "benefits": [
+        "Kuliah vokasi 1 tahun",
+        "Asrama",
+        "Tunjangan",
+        "Pelatihan kepemimpinan"
+      ],
+      "language_requirement": "TOEFL iBT 61",
+      "source_url": "https://www.worldlearning.org/cci",
+      "apply_url": null
+    },
+    {
+      "id": "humphrey",
+      "name": "Hubert H. Humphrey Fellowship",
+      "provider": "Pemerintah Amerika Serikat",
+      "country": "Amerika Serikat",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Program non-gelar 10 bulan + tunjangan + tiket",
+      "funding_amount": 400000000,
+      "deadline": "2027-06-30",
+      "requirements": [
+        "Sudah bergelar S1",
+        "Pengalaman kerja minimal 5 tahun",
+        "TOEFL iBT minimal 71",
+        "Rencana kontribusi publik"
+      ],
+      "benefits": [
+        "Program non-gelar di AS",
+        "Tunjangan bulanan",
+        "Tiket",
+        "Jaringan profesional"
+      ],
+      "language_requirement": "TOEFL iBT 71",
+      "source_url": "https://www.aminef.or.id",
+      "apply_url": null
+    },
+    {
+      "id": "ireland-government",
+      "name": "Government of Ireland International Education Scholarship",
+      "provider": "Pemerintah Irlandia",
+      "country": "Irlandia",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.2,
+      "funding": "Biaya kuliah 1 tahun + tunjangan hidup",
+      "funding_amount": 300000000,
+      "deadline": "2027-03-31",
+      "requirements": [
+        "IPK minimal 3.20",
+        "IELTS 6.5",
+        "Surat penerimaan kampus Irlandia",
+        "Esai rencana studi"
+      ],
+      "benefits": [
+        "Potongan/penuh biaya kuliah",
+        "Tunjangan hidup",
+        "Dukungan riset"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://hea.ie",
+      "apply_url": null
+    },
+    {
+      "id": "vanier-kanada",
+      "name": "Vanier Canada Graduate Scholarship",
+      "provider": "Pemerintah Kanada",
+      "country": "Kanada",
+      "degree_levels": [
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.5,
+      "funding": "Tunjangan doktoral 3 tahun + dana riset",
+      "funding_amount": 900000000,
+      "deadline": "2027-11-01",
+      "requirements": [
+        "Mendaftar program doktoral di Kanada",
+        "IPK minimal 3.50",
+        "IELTS 6.5",
+        "Proposal riset dan rekomendasi akademik"
+      ],
+      "benefits": [
+        "Tunjangan tahunan besar",
+        "Dana riset",
+        "Jaringan peneliti"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://vanier.gc.ca",
+      "apply_url": "https://vanier.gc.ca/en/home-accueil.html"
+    },
+    {
+      "id": "canada-asean",
+      "name": "Canada-ASEAN Scholarships and Educational Exchanges (SEED)",
+      "provider": "Pemerintah Kanada",
+      "country": "Kanada",
+      "degree_levels": [
+        "D3",
+        "S1",
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah pertukaran 1 semester + tunjangan",
+      "funding_amount": 150000000,
+      "deadline": "2027-04-15",
+      "requirements": [
+        "Mahasiswa aktif",
+        "IPK minimal 3.00",
+        "IELTS 6.0",
+        "Rekomendasi kampus asal"
+      ],
+      "benefits": [
+        "Pertukaran 1 semester",
+        "Tunjangan",
+        "Tiket",
+        "Asuransi"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://www.educanada.ca",
+      "apply_url": null
+    },
+    {
+      "id": "orange-tulip",
+      "name": "Orange Tulip Scholarship",
+      "provider": "Nuffic Neso Indonesia",
+      "country": "Belanda",
+      "degree_levels": [
+        "S1",
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Potongan biaya kuliah 25-100%",
+      "funding_amount": 120000000,
+      "deadline": "2027-03-01",
+      "requirements": [
+        "IPK minimal 3.00",
+        "IELTS 6.0",
+        "Surat penerimaan kampus Belanda",
+        "Motivation letter"
+      ],
+      "benefits": [
+        "Potongan biaya kuliah",
+        "Dukungan visa",
+        "Jaringan alumni"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://www.nesoindonesia.or.id",
+      "apply_url": null
+    },
+    {
+      "id": "stuned",
+      "name": "StuNed Scholarship",
+      "provider": "Pemerintah Belanda",
+      "country": "Belanda",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan hidup + asuransi",
+      "funding_amount": 350000000,
+      "deadline": "2027-03-31",
+      "requirements": [
+        "IPK minimal 3.00",
+        "IELTS 6.5",
+        "Pengalaman kerja minimal 2 tahun",
+        "LoA kampus Belanda"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan hidup",
+        "Asuransi",
+        "Tiket"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://www.nesoindonesia.or.id",
+      "apply_url": null
+    },
+    {
+      "id": "csc-china",
+      "name": "Chinese Government Scholarship (CSC)",
+      "provider": "Pemerintah China",
+      "country": "China",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + asrama + tunjangan bulanan",
+      "funding_amount": 150000000,
+      "deadline": "2027-01-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Usia maksimal 25 (S1) / 35 (S2)",
+        "IELTS 6.0 atau HSK sesuai program",
+        "Rencana studi"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Asrama",
+        "Tunjangan bulanan",
+        "Asuransi"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://www.campuschina.org",
+      "apply_url": null
+    },
+    {
+      "id": "swedia-si",
+      "name": "Swedish Institute Scholarship for Global Professionals",
+      "provider": "Pemerintah Swedia",
+      "country": "Swedia",
+      "degree_levels": [
+        "S2"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya kuliah + tunjangan hidup + asuransi",
+      "funding_amount": 300000000,
+      "deadline": "2027-01-20",
+      "requirements": [
+        "IPK minimal 3.00",
+        "IELTS 6.5",
+        "Pengalaman kerja/organisasi minimal 2 tahun",
+        "Motivation letter"
+      ],
+      "benefits": [
+        "Biaya kuliah penuh",
+        "Tunjangan hidup",
+        "Asuransi",
+        "Jaringan alumni"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://si.se",
+      "apply_url": null
+    },
+    {
+      "id": "finlandia-fellowship",
+      "name": "Finland Fellowship",
+      "provider": "Pemerintah Finlandia",
+      "country": "Finlandia",
+      "degree_levels": [
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.2,
+      "funding": "Biaya kuliah + tunjangan hidup",
+      "funding_amount": 280000000,
+      "deadline": "2027-01-10",
+      "requirements": [
+        "IPK minimal 3.20",
+        "IELTS 6.5",
+        "Surat penerimaan kampus Finlandia"
+      ],
+      "benefits": [
+        "Biaya kuliah",
+        "Tunjangan hidup",
+        "Dukungan riset"
+      ],
+      "language_requirement": "IELTS 6.5",
+      "source_url": "https://www.studyinfinland.fi",
+      "apply_url": null
+    },
+    {
+      "id": "bca",
+      "name": "Beasiswa BCA",
+      "provider": "PT Bank Central Asia",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Bantuan biaya pendidikan per semester",
+      "funding_amount": 12000000,
+      "deadline": "2027-05-15",
+      "requirements": [
+        "Mahasiswa semester 2-6",
+        "IPK minimal 3.00",
+        "Tidak menerima beasiswa lain",
+        "Lolos seleksi wawancara"
+      ],
+      "benefits": [
+        "Bantuan biaya kuliah",
+        "Pelatihan keterampilan",
+        "Jaringan perusahaan"
+      ],
+      "language_requirement": null,
+      "source_url": "https://www.bca.co.id",
+      "apply_url": "https://www.bca.co.id/id/tentang-bca/bca-dalam-berita/beasiswa"
+    },
+    {
+      "id": "genbi",
+      "name": "Beasiswa Bank Indonesia (GenBI)",
+      "provider": "Bank Indonesia",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Tunjangan bulanan + program pengembangan",
+      "funding_amount": 9600000,
+      "deadline": "2027-02-28",
+      "requirements": [
+        "Mahasiswa semester 4-6",
+        "IPK minimal 3.00",
+        "Aktif organisasi",
+        "Bersedia mengikuti kegiatan GenBI"
+      ],
+      "benefits": [
+        "Tunjangan bulanan",
+        "Pelatihan kepemimpinan",
+        "Relawan literasi"
+      ],
+      "language_requirement": null,
+      "source_url": "https://www.bi.go.id",
+      "apply_url": null
+    },
+    {
+      "id": "astra-1st",
+      "name": "Beasiswa Astra 1st",
+      "provider": "Astra International",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Bantuan biaya kuliah + tunjangan",
+      "funding_amount": 10000000,
+      "deadline": "2027-06-30",
+      "requirements": [
+        "Mahasiswa semester 2-6",
+        "IPK minimal 3.00",
+        "Aktif kegiatan sosial/kepemimpinan"
+      ],
+      "benefits": [
+        "Bantuan biaya kuliah",
+        "Pelatihan",
+        "Magang di grup Astra"
+      ],
+      "language_requirement": null,
+      "source_url": "https://www.astra.co.id",
+      "apply_url": null
+    },
+    {
+      "id": "bpi",
+      "name": "Beasiswa Pendidikan Indonesia (BPI)",
+      "provider": "Kemendikbudristek",
+      "country": "Indonesia",
+      "degree_levels": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "fields": [
+        "semua"
+      ],
+      "min_gpa": 3.0,
+      "funding": "Biaya pendidikan + biaya hidup + dukungan riset",
+      "funding_amount": 60000000,
+      "deadline": "2027-04-15",
+      "requirements": [
+        "IPK minimal 3.00",
+        "Lolos seleksi program studi",
+        "Esai rencana studi",
+        "Surat rekomendasi"
+      ],
+      "benefits": [
+        "Biaya pendidikan",
+        "Biaya hidup",
+        "Dukungan riset",
+        "Seminar"
+      ],
+      "language_requirement": "IELTS 6.0",
+      "source_url": "https://beasiswa.kemdikbud.go.id",
+      "apply_url": null
+    }
+  ]
+}

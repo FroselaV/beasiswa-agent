@@ -1,0 +1,53 @@
+"""Lapisan database (SQLite)."""
+
+from backend.db.database import connection, db_path, init_db
+from backend.db.repositories import (
+    count_programs,
+    count_scholarships,
+    count_universities,
+    delete_student,
+    get_program,
+    get_scholarship,
+    get_student,
+    get_university,
+    latest_analysis,
+    list_analyses,
+    list_programs,
+    list_recommendation_runs,
+    list_scholarships,
+    list_students,
+    list_universities,
+    replace_scholarships,
+    replace_universities,
+    save_analysis,
+    save_recommendation_run,
+    upsert_student,
+)
+from backend.db.seed import seed_catalog
+
+__all__ = [
+    "connection",
+    "count_programs",
+    "count_scholarships",
+    "count_universities",
+    "db_path",
+    "delete_student",
+    "get_program",
+    "get_scholarship",
+    "get_student",
+    "get_university",
+    "init_db",
+    "latest_analysis",
+    "list_analyses",
+    "list_programs",
+    "list_recommendation_runs",
+    "list_scholarships",
+    "list_students",
+    "list_universities",
+    "replace_scholarships",
+    "replace_universities",
+    "save_analysis",
+    "save_recommendation_run",
+    "seed_catalog",
+    "upsert_student",
+]

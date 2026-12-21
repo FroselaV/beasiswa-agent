@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "catatan": "Halaman resmi yang diperiksa rutin saat pengecekan beasiswa. Tambah/ubah di sini; seed mendeteksi perubahan lewat hash.",
+  "sources": [
+    {
+      "id": "lpdp",
+      "name": "LPDP Kemenkeu",
+      "url": "https://lpdp.kemenkeu.go.id/beasiswa/",
+      "country": "Indonesia",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "kip-kuliah",
+      "name": "KIP Kuliah Merdeka",
+      "url": "https://kip-kuliah.kemdikbud.go.id",
+      "country": "Indonesia",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "kemdikbud-beasiswa",
+      "name": "Beasiswa Kemdikbudristek",
+      "url": "https://beasiswa.kemdikbud.go.id",
+      "country": "Indonesia",
+      "kind": "listing",
+      "active": false,
+      "catatan": "Domain beasiswa.kemdikbud.go.id tidak dapat dihubungi (DNS gagal) per 22 Nov 2026."
+    },
+    {
+      "id": "australia-awards",
+      "name": "Australia Awards Indonesia",
+      "url": "https://www.australiaawardsindonesia.org",
+      "country": "Australia",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "chevening",
+      "name": "Chevening Scholarships",
+      "url": "https://www.chevening.org/scholarships/",
+      "country": "Inggris",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "daad",
+      "name": "DAAD Scholarships",
+      "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+      "country": "Jerman",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "gks-korea",
+      "name": "Global Korea Scholarship",
+      "url": "https://www.studyinkorea.go.kr",
+      "country": "Korea Selatan",
+      "kind": "listing",
+      "active": true
+    },
+    {
+      "id": "turkiye-burslari",
+      "name": "Türkiye Bursları",
+      "url": "https://turkiyeburslari.gov.tr",
+      "country": "Turki",
+      "kind": "listing",
+      "active": true
+    }
+  ]
+}
